@@ -1,4 +1,6 @@
-package org.example.Classes;
+package org.example.Services;
+
+import org.example.Classes.Mark;
 
 public class Board {
     private final int size;

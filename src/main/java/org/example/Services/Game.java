@@ -1,4 +1,7 @@
-package org.example.Classes;
+package org.example.Services;
+
+import org.example.Classes.GameStatus;
+import org.example.Classes.Player;
 
 public class Game {
     private final Player playerOne;
